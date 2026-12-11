@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ejercicio 1: LinearLayout · Tarjeta de perfil -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@mipmap/ic_launcher_round"
+        android:contentDescription="Foto de perfil" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="David León"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estudiante de Computación · UTPL"
+        android:textSize="14sp" />
+
+    <!-- Fila de botones: width 0dp + layout_weight reparte el ancho disponible.
+         Tarea 2: si "Mensaje" tiene layout_weight="2" (y Seguir "1"), Mensaje ocupa
+         el doble que Seguir (2/3 frente a 1/3 del espacio sobrante).
+         Tarea 3: con tres botones de weight "1", cada uno ocupa 1/3. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Seguir" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Mensaje" />
+
+        <!-- Tarea 3: tercer botón con el mismo peso que "Seguir" -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Compartir" />
+    </LinearLayout>
+
+    <!-- Tarea 4: biografía limitada a tres líneas; lo que sobra se corta con "…" -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:maxLines="3"
+        android:ellipsize="end"
+        android:text="Estudiante de Ingeniería en Ciencias Computacionales en la UTPL. Nacido en Galápagos y radicado en Loja. Me interesa usar la tecnología para crear: cine, edición de video, imagen y narrativa. Este texto es más largo a propósito para comprobar que maxLines lo corta en la tercera línea." />
+</LinearLayout>

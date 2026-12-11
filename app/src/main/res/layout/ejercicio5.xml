@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ejercicio 5: GridLayout · Calculadora básica
+     LinearLayout vertical: arriba la pantalla (Tarea 3), abajo el teclado. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Tarea 3: pantalla alineada a la derecha, 40sp -->
+    <TextView
+        android:id="@+id/tvPantalla"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:maxLines="1"
+        android:padding="16dp"
+        android:text="0"
+        android:textSize="40sp" />
+
+    <!-- Tarea 1: teclado completo de 4 columnas.
+         Fila 1: 7 8 9 ÷ | Fila 2: 4 5 6 × | Fila 3: 1 2 3 −
+         Fila 4: 0 (2 columnas) C + | Fila 5: = (2 columnas, a la derecha) -->
+    <GridLayout
+        android:id="@+id/gridTeclado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4">
+
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="7" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="8" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="9" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="÷" />
+
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="4" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="5" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="6" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="×" />
+
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="1" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="2" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="3" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="−" />
+
+        <!-- El 0 del código base: ocupa dos columnas -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="2"
+            android:text="0" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="C" />
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:text="+" />
+
+        <!-- Tarea 2: "=" ocupa dos columnas (empieza en la columna 2 para quedar a la derecha) -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_column="2"
+            android:layout_columnSpan="2"
+            android:layout_columnWeight="2"
+            android:text="=" />
+    </GridLayout>
+</LinearLayout>

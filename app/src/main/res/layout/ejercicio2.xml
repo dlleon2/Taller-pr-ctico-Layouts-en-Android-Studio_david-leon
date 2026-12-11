@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ejercicio 2: RelativeLayout · Tarjeta de noticia -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <!-- Tarea 3: las demás vistas se posicionan respecto a este id. Si se elimina,
+         @id/imgNoticia ya no existe: el proyecto no compila, y si se quita solo la
+         regla, las vistas se apilan en la esquina superior izquierda, encima de la imagen. -->
+    <ImageView
+        android:id="@+id/imgNoticia"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="Imagen de la noticia"
+        android:src="@mipmap/ic_launcher" />
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:text="Título de la noticia"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvFecha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitulo"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:text="11 de diciembre de 2026" />
+
+    <!-- Tarea 1: autor debajo de la fecha -->
+    <TextView
+        android:id="@+id/tvAutor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvFecha"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@id/imgNoticia"
+        android:text="Por: David León"
+        android:textStyle="italic" />
+
+    <!-- Tarea 2: antes estaba layout_below="@id/imgNoticia" (debajo de la imagen).
+         Ahora su borde inferior coincide con el de la imagen (layout_alignBottom)
+         y sigue pegado al borde derecho del padre (layout_alignParentEnd). -->
+    <Button
+        android:id="@+id/btnLeer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/imgNoticia"
+        android:layout_alignParentEnd="true"
+        android:text="Leer más" />
+</RelativeLayout>
