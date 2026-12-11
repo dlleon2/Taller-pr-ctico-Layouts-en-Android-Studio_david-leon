@@ -10,7 +10,7 @@ Basado en el proyecto de clase `Taller2_Bim2` (Jetpack Compose). La botonera pri
 4. **FrameLayout**: ícono con insignia y banner
 5. **GridLayout**: calculadora básica
 
-Las respuestas a las preguntas de verificación, las conclusiones y las recomendaciones están en [INFORME.md](INFORME.md). Las capturas del emulador están en la carpeta `capturas/`.
+Las respuestas a las preguntas de verificación, las conclusiones y las recomendaciones están en [INFORME.md](INFORME.md). Las capturas del emulador están en la carpeta [`capturas/`](capturas/).
 
 ## Cómo ejecutarlo
 

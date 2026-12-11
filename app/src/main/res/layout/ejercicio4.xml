@@ -14,7 +14,8 @@
 
         <!-- Tarea 2: en un FrameLayout cada vista se dibuja encima de la anterior;
              la última del XML queda al frente. Si se pone el TextView antes que el
-             ImageView, la imagen tapa la insignia. -->
+             ImageView, la imagen se dibuja encima de la insignia (aquí la tapa solo
+             en parte porque el ícono es redondo con esquinas transparentes). -->
         <ImageView
             android:layout_width="100dp"
             android:layout_height="100dp"
