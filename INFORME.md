@@ -1,9 +1,9 @@
 # Informe del Taller práctico: Layouts en Android Studio
 
-**Estudiante:** David León
-**Carrera:** Ingeniería en Ciencias Computacionales, UTPL
-**Proyecto base:** Taller2_Bim2 (el proyecto que hicimos en clase con Jetpack Compose)
-**Repositorio:** https://github.com/dlleon2/taller-pr-ctico-layouts-en-android-studio_david-leon
+**Estudiante:** David León  
+**Carrera:** Ingeniería en Ciencias Computacionales, UTPL  
+**Proyecto base:** Taller2_Bim2 (el proyecto que hicimos en clase con Jetpack Compose)  
+**Repositorio:** https://github.com/dlleon2/taller-pr-ctico-layouts-en-android-studio_david-leon  
 **Pruebas:** Android Studio Rabbit 3 con el emulador Medium Phone API 37
 
 ## 1. Cómo está organizado el proyecto
